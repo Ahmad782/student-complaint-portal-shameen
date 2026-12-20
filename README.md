@@ -35,7 +35,7 @@ Laravel 13 (PHP), Blade, Bootstrap 5.3, SQLite, PHPUnit
 
 ## How to run
 
-You need PHP 8.3 or newer (with `mbstring`, `openssl`, `fileinfo` and `pdo_sqlite`) and Composer 2.
+You need PHP 8.3 or newer (with `mbstring`, `openssl`, `fileinfo` and `pdo_sqlite`) and Composer 2. Check your version with `php -v`: many XAMPP installs still have PHP 8.2, which does not work.
 
 ```
 git clone https://github.com/Ahmad782/student-complaint-portal-shameen.git
